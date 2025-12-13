@@ -122,110 +122,114 @@
                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg> Content Intelligence Report
             </h3>
             <div class="bg-slate-900 rounded-xl shadow-lg border border-slate-800 overflow-hidden">
-                <table class="w-full table-fixed border-collapse">
+                <div class="overflow-x-auto -mx-4 md:mx-0">
+                    <div class="inline-block min-w-full align-middle px-4 md:px-0">
+                        <table class="min-w-full md:w-full border-collapse">
                     <thead>
                         <tr class="bg-gradient-to-r from-red-600 to-orange-500">
-                             <th class="p-4 font-bold text-white text-sm uppercase tracking-wider text-center border-r border-red-500/50">
-                                <div class="flex items-center justify-center gap-2"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg> Source</div>
+                             <th class="p-2 md:p-4 font-bold text-white text-xs md:text-sm uppercase tracking-wider text-center border-r border-red-500/50 whitespace-nowrap min-w-[120px]">
+                                <div class="flex items-center justify-center gap-1 md:gap-2"><svg class="w-4 h-4 md:w-5 md:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg> Source</div>
                              </th>
-                             <th class="p-4 font-bold text-white text-sm uppercase tracking-wider text-center border-r border-red-500/50">
-                                <div class="flex flex-col items-center"><svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 10 10 0 0 0-5-5 M15.6 15.6 12 12 M19 5.5a9 9 0 0 0-4-3.8 M15 2a10 10 0 0 1 0 20 M12 12h.01" /></svg> Performance</div>
+                             <th class="p-2 md:p-4 font-bold text-white text-xs md:text-sm uppercase tracking-wider text-center border-r border-red-500/50 whitespace-nowrap min-w-[100px]">
+                                <div class="flex flex-col items-center"><svg class="w-4 h-4 md:w-5 md:h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 10 10 0 0 0-5-5 M15.6 15.6 12 12 M19 5.5a9 9 0 0 0-4-3.8 M15 2a10 10 0 0 1 0 20 M12 12h.01" /></svg> Performance</div>
                              </th>
-                             <th class="p-4 font-bold text-white text-sm uppercase tracking-wider text-center border-r border-red-500/50">
-                                <div class="flex flex-col items-center"><svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M7 13v-3a5 5 0 0 1 10 0v3h3v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-6h3zm3-7a2 2 0 1 1 4 0v4h-4V6z" /></svg> Comfort</div>
+                             <th class="p-2 md:p-4 font-bold text-white text-xs md:text-sm uppercase tracking-wider text-center border-r border-red-500/50 whitespace-nowrap min-w-[100px]">
+                                <div class="flex flex-col items-center"><svg class="w-4 h-4 md:w-5 md:h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M7 13v-3a5 5 0 0 1 10 0v3h3v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-6h3zm3-7a2 2 0 1 1 4 0v4h-4V6z" /></svg> Comfort</div>
                              </th>
-                             <th class="p-4 font-bold text-white text-sm uppercase tracking-wider text-center border-r border-red-500/50">
-                                <div class="flex flex-col items-center"><svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z M12 18h.01 M8 21h8" /></svg> Tech</div>
+                             <th class="p-2 md:p-4 font-bold text-white text-xs md:text-sm uppercase tracking-wider text-center border-r border-red-500/50 whitespace-nowrap min-w-[100px]">
+                                <div class="flex flex-col items-center"><svg class="w-4 h-4 md:w-5 md:h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z M12 18h.01 M8 21h8" /></svg> Tech</div>
                              </th>
-                             <th class="p-4 font-bold text-white text-sm uppercase tracking-wider text-center">
-                                <div class="flex flex-col items-center"><svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z M7 7h.01" /></svg> Economy</div>
+                             <th class="p-2 md:p-4 font-bold text-white text-xs md:text-sm uppercase tracking-wider text-center whitespace-nowrap min-w-[100px]">
+                                <div class="flex flex-col items-center"><svg class="w-4 h-4 md:w-5 md:h-5 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z M7 7h.01" /></svg> Economy</div>
                              </th>
                         </tr>
                     </thead>
                     <tbody>
                         
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">Gagan Choudhary</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">Gagan Choudhary</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">Ask CarGuru</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">Ask CarGuru</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">Autocar India</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">Autocar India</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">Faisal Khan</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">Faisal Khan</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">DDS</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">DDS</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">TeamBHP</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">TeamBHP</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-purple-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 5v14 M19 12l-7 7-7-7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">India Today</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">India Today</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">Money Control</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">Money Control</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">NDTV</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">NDTV</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
     <tr class="border-b border-slate-800 hover:bg-slate-900/50 transition-colors">
-        <td class="p-4 font-bold text-slate-300 text-sm text-center border-r border-slate-800 truncate">Reddit</td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 border-r border-slate-800 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
-        <td class="p-4 text-center"><svg class="w-6 h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 font-bold text-slate-300 text-xs md:text-sm text-center border-r border-slate-800 whitespace-nowrap">Reddit</td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-amber-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14 M12 5l7 7-7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 border-r border-slate-800 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
+        <td class="p-2 md:p-4 text-center"><svg class="w-5 h-5 md:w-6 md:h-6 text-emerald-500 mx-auto drop-shadow-md" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 19V5 M5 12l7-7 7 7" /></svg></td>
     </tr>
   
                     </tbody>
-                </table>
+                        </table>
+                    </div>
+                </div>
             </div>
         </div>
 
